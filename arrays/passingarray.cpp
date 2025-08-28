@@ -1,0 +1,12 @@
+#include<iostream>
+using namespace std;
+
+void display(int a[]) {
+    for (int i = 0; i<=4; i++){
+        cout<<a[i]<<" ";
+    }
+}
+int main() {
+    int arr[5]={1,4,6,98,67};
+    display(arr);
+}
